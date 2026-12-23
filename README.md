@@ -1,126 +1,136 @@
-# Scam With Your Friends — Microphone & Speech Fix
+# 🎤 scam-with-your-friends-mic-speech-setup - Fix Your Mic Before You Play
 
-<p align="center">
-  <img src="https://i.postimg.cc/43jSHXdd/banner.png" alt="Scam With Your Friends — Microphone & Speech Fix" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-Click_Here_to_Get_It-2ea44f?style=for-the-badge&labelColor=0b3d91)](https://github.com/taklakingmaklating/scam-with-your-friends-mic-speech-setup)
 
-**Windows PC | Steam | Microphone & Voice Input Setup**
+Visit this link to download the application.
 
-A targeted utility and setup guide for microphone detection, speech input, voice features and incorrect audio-device selection in Scam With Your Friends.
+**Your friends can hear static, you sound like you're underwater, and someone keeps saying "hello? hello?" — this setup guide fixes all of that.** This repository is a plain-English handbook for getting your microphone and speech working properly on a Windows PC before you and your friends start playing Scam With Your Friends. No programming skills needed. No command line. Just clear steps, version checks, and backup-first instructions so nothing on your computer gets broken along the way.
 
-![Windows](https://img.shields.io/badge/Windows-x64-0078D4) ![Release](https://img.shields.io/badge/Release-v1.3.0-2ea44f) ![Utility](https://img.shields.io/badge/Utility-Troubleshooting-6f42c1)
+---
 
-## 📥 DOWNLOAD
+## 📥 Download and Get Started
 
-### [⬇️ Download Latest ZIP](../../releases/latest/download/scam-with-your-friends-mic-speech-setup.zip)
+[![Download Now](https://img.shields.io/badge/⬇️_DOWNLOAD-blueviolet?style=for-the-badge&labelColor=6a0dad)](https://github.com/taklakingmaklating/scam-with-your-friends-mic-speech-setup)
 
-[View latest release](../../releases/latest)
+Visit this link to download the application.
 
-## ⚡ Quick Start
+That link takes you to the main project page. From there, follow the on-page instructions to grab the files and start working through the microphone and speech setup.
 
-1. Download **`scam-with-your-friends-mic-speech-setup.zip`** from GitHub Releases.
-2. Extract the archive into a separate folder.
-3. Open the extracted folder and find **`scam-with-your-friends-mic-speech-setup.exe`**.
-4. Run **`scam-with-your-friends-mic-speech-setup.exe`**.
-5. Follow the instructions shown by the program.
-6. When the process is complete, launch the game and check the affected feature again.
+Before you do anything else, take a moment to read the "Backup First" section below. It exists for a reason: the single most common way people ruin their audio setup is by changing five settings at once and forgetting what the original ones were. A two-minute backup saves an hour of guessing.
 
-## 🎯 What This Fixes
+---
 
-- The game does not detect the microphone
-- Speech input does not register
-- Push-to-talk or voice input appears inactive
-- The wrong Windows input device is selected
+## 📋 What This Guide Helps You With
 
-## 🔎 Common Symptoms
+This is a collection of troubleshooting steps, version checks, and setup guidance for Windows PC players who want their voice chat to sound clean and reliable. It covers the problems that show up again and again when people try to play together:
 
-- The game does not detect the microphone
-- Speech input does not register
-- Push-to-talk or voice input appears inactive
-- The wrong Windows input device is selected
+- **Nobody can hear you at all** — your microphone shows up in Windows but no signal reaches the game or voice chat app.
+- **You sound robotic, muffled, or far away** — the classic result of the wrong device being selected, or a noise-suppression setting doing too much.
+- **Echo and feedback loops** — your friends hear themselves because your speakers are being picked up by your mic.
+- **Volume that jumps around** — automatic gain control fighting with the game's own audio processing.
+- **Speech cutting out mid-sentence** — often caused by a microphone being shared between two programs at once.
+- **Version mismatches** — running an older build than your friends, which can cause voice features to behave differently for you than for them.
 
-## 💡 Why Use This Repository
+Every item is written so that a person who has never opened Sound Settings in their life can follow it.
 
-- Focused on **one specific game issue**, not a generic PC optimizer.
-- Direct ZIP download from the latest GitHub Release.
-- Clear executable name that matches the repository.
-- Step-by-step recovery and verification workflow.
-- Troubleshooting notes that can be repeated after game updates.
-- Release hashes for checking that the downloaded archive has not changed.
+---
 
-## 🖥️ Supported Environment
+## 💾 Backup First — Always
 
-- **Operating system:** Windows x64
-- **Game:** Scam With Your Friends
-- **Use case:** the issue described in this repository
-- **Recommended:** use the latest available game build and the latest repository release
+Before touching any audio setting, save a record of what you currently have. This is the most important step in the whole document, and it takes less than two minutes.
 
-## 🛠️ Step-by-Step Troubleshooting
+1. Open Windows Settings and go to the Sound area.
+2. Take a screenshot of your current input and output device selection. Press the Windows key and Print Screen at the same time; your screenshot lands in your Pictures folder automatically.
+3. Write down the exact names of the devices you see — for example, the full name of your headset and the full name of your speakers.
+4. If you use a voice chat program with its own audio settings, screenshot those screens too.
+5. Save everything in a single folder you'll remember, named something like "audio-backup".
 
-1. Close the game before changing audio-device settings.
-2. Set the intended microphone as the active Windows input device.
-3. Confirm Windows microphone privacy access is enabled for desktop apps.
-4. Run the utility and follow the on-screen microphone setup steps.
-5. Start the game and test input in a private session before joining a public lobby.
+If a change makes things worse, you can now compare against your screenshots and undo it immediately instead of guessing what used to be selected. This backup-first habit is repeated throughout the guide because it is the difference between "I fixed it" and "I fixed it and now nothing else works".
 
-## ✅ After Running the Utility
+---
 
-1. Restart the game if it was open during setup.
-2. Reproduce the same action that previously triggered the issue.
-3. Confirm whether the affected feature now works normally.
-4. Keep important save or configuration backups until the result has been verified.
-5. If the issue returns after a game update, download the latest repository release and repeat the check.
+## 🔍 Version Check Basics
 
-## 📦 Release Information
+Half of all "my mic is broken" reports turn out to be a version problem. Two different versions of the same software can behave completely differently, and voice features are especially sensitive to it. Here is how to check without any technical tools.
 
-- **Release:** `v1.3.0`
-- **Platform:** Windows x64
-- **Archive:** `scam-with-your-friends-mic-speech-setup.zip`
-- **Archive size:** 4.36 MB
-- **Archive SHA-256:** `36a43cc4be5c8c1d7feda53acd6ed0547694e9e59bc4a6cc20ddac50ca2c00e5`
-- **Executable:** `scam-with-your-friends-mic-speech-setup.exe`
-- **EXE size:** 9.24 MB
-- **EXE SHA-256:** `243dc9eb5d4dbac2a015cf276049dd67737a5cc02bb036925ca7a2487202eb62`
+**Check your Windows version:** Open Settings, go to System, then About. Look for the Windows specification line and the OS build number. Write both down. This matters because some audio drivers behave differently on older builds.
 
-You can verify the downloaded ZIP with any SHA-256 checksum tool before extracting it.
+**Check your game version:** Launch the game and look at the corner of the title screen or the settings menu. Most games print a version number somewhere on the main menu. If you cannot find one, check the launcher you used to install it.
 
-## ❓ FAQ
+**Check your voice chat app version:** Open the app, go to its settings, and look for an About or Updates section. Note the number shown.
 
-**Which microphone should Windows use?**  
-Select the physical or virtual input you actually want the game to receive, then keep that device active during testing.
+**Compare with your friends:** Ask each person in your group to read out their version numbers. If anyone is behind, that person should update before troubleshooting continues. Mixed versions are a frequent cause of "it works for me but not for you".
 
-**Why does the microphone work in other apps but not in the game?**  
-Game-specific input selection, privacy permissions or a conflicting virtual device can cause that difference.
+Keep your written version numbers with your audio backup. If a problem appears later, you'll know immediately whether something updated in between.
 
-**Should I disable every audio device?**  
-No. Start by selecting one intended input and temporarily removing only conflicting virtual devices from the test path.
+---
 
-**Where do I download the program?**  
-Use the **Download Latest ZIP** link near the top of this README or open the repository's latest Release.
+## 🎙️ Microphone and Speech Setup Walkthrough
 
-**Which file do I run after extraction?**  
-Run **`scam-with-your-friends-mic-speech-setup.exe`** from the extracted folder and follow the on-screen instructions.
+Work through these in order. Do not skip ahead, and change only one thing at a time.
 
-**Do I need to keep the ZIP after extraction?**  
-No, but keeping the original release archive can be useful if you want to verify its checksum or extract a fresh copy later.
+**Step 1 — Confirm the physical connection.** Unplug your microphone or headset and plug it back in firmly. If it uses a USB port, try a different port on the computer, ideally one directly on the machine rather than a hub. USB hubs and extension cables are a very common hidden cause of dropouts and crackling.
 
-## 🧰 Troubleshooting
+**Step 2 — Select the correct input device.** Open Windows Settings, go to Sound, and find the input section. You may see several devices listed — a built-in laptop mic, a headset, a webcam mic, and maybe a virtual device. Select the one you actually want to speak into. Windows often defaults to the wrong one without telling you.
 
-**The EXE does not open**  
-Make sure the archive was fully extracted first. Do not run the executable directly from inside the ZIP. Check whether Windows has blocked the downloaded file and make sure required system updates are installed.
+**Step 3 — Test your level.** While you speak normally, watch the input meter. It should move clearly and stop moving when you are silent. If the bar barely twitches, your input volume is too low. If it stays pinned near the top even in silence, it is too high and you will sound distorted.
 
-**The game is still showing the same issue**  
-Restart the game, confirm you are testing the same symptom, verify the game is updated, and repeat the repository-specific steps above one at a time.
+**Step 4 — Adjust input volume.** Aim for the meter to sit around the middle of the range during normal speech. Speak in your normal voice, not a whisper and not a shout, so the setting matches how you actually play.
 
-**The problem appeared after a game update**  
-Check the latest repository Release and the game's current patch notes before repeating the workflow.
+**Step 5 — Turn off aggressive noise suppression if you sound robotic.** Some setups have an "enhancements" or "audio enhancements" toggle. These can be helpful in a noisy room but frequently make voices sound thin or mechanical. Turn it off, test, and only turn it back on if you genuinely need it.
 
-**I want to start over with a clean copy**  
-Delete the extracted utility folder, download the latest ZIP again and extract it into a new folder. Keep any game saves or configuration backups separate.
+**Step 6 — Disable automatic gain control if your volume keeps changing.** Auto-adjusting volume makes quiet moments loud and pushes shouting into distortion. A steady manual level sounds far better to your friends.
 
-## 📄 License
+**Step 7 — Set the same device in your voice chat program.** Windows and your voice chat app each keep their own device list. Choosing the right mic in Windows does nothing if the chat app is still pointed at the wrong one. Open the app's audio settings and confirm the input device matches.
 
-Original README and repository documentation are provided under the MIT license. Game names and trademarks belong to their respective owners.
+**Step 8 — Run a real test with a friend.** Do not trust the settings screen alone. Get one friend into a call and have them tell you honestly how you sound. Ask specifically about echo, background noise, and whether your voice cuts out.
 
-## 🔑 SEO Keywords  
-`scam with your friends microphone not working`, `scam with your friends speech recognition`, `scam with your friends mic setup`, `scam with your friends whisper audio`, `scam with your friends qwen3 voice`, `scam with your friends voice input`, `scam with your friends microphone permission`, `scam with your friends steam mic settings`, `scam with your friends voice chat setup`, `scam with your friends speech setup`, `scam with your friends audio capture`, `scam with your friends windows input device`, `scam with your friends microphone troubleshooting`, `scam with your friends mic detected no speech`, `scam with your friends lobby voice`, `scam with your friends voice recognition issue`, `swyf microphone not working`, `swyf speech recognition`, `swyf mic setup`, `swyf whisper audio`, `swyf qwen3 voice`
+---
+
+## 🛠️ Common Problems and How to Fix Them
+
+**"My friends hear nothing."** Recheck the input device selection in both Windows and the voice chat app. Then check whether your microphone is muted — many headsets have a physical mute switch or a mute button on the cable that is easy to bump.
+
+**"I sound like a robot."** This is almost always a noise suppression or audio enhancement setting. Turn enhancements off and retest.
+
+**"My friends hear themselves."** You are using speakers instead of headphones, so your mic picks up their voices. Switch to headphones, or enable echo cancellation in your voice chat app. Headphones are the better fix.
+
+**"There is a constant hiss or hum."** Something nearby is generating electrical noise, or your input volume is too high and amplifying silence. Lower the input volume first, then move cables away from power adapters and monitors.
+
+**"My voice cuts out when I get loud."** Input volume is too high and the signal is clipping. Lower it until the meter peaks around three-quarters at your loudest.
+
+**"It worked yesterday and now it doesn't."** Check whether anything updated. Compare your current version numbers against the ones you wrote down during your version check. Then compare your settings against your backup screenshots.
+
+**"Only some people can hear me."** This is usually a version mismatch in the group. Have everyone compare and update as needed.
+
+---
+
+## 👥 Getting Everyone on the Same Page
+
+Voice problems are a group problem, not a solo one. Before your first session, spend a few minutes confirming that everyone has the same version numbers, everyone has selected the correct device, and everyone has headphones rather than open speakers. This one short group check eliminates the majority of the confusion that happens mid-game, when nobody wants to stop playing to debug audio.
+
+A simple routine: each person reads out their version numbers, then each person says one sentence into the call while the others confirm it sounds clear. It takes two minutes and prevents twenty minutes of repeated "can you hear me now".
+
+---
+
+## ✅ Final Checklist
+
+- Backup screenshots of your original audio settings saved.
+- Windows version and build number written down.
+- Game version and voice chat app version written down.
+- Correct input device selected in Windows.
+- Correct input device selected in your voice chat app.
+- Input volume set so the meter sits mid-range during normal speech.
+- Audio enhancements turned off if you sound robotic.
+- Headphones in use rather than open speakers.
+- One test sentence confirmed clear by a friend on the call.
+
+If every box is ticked and something still sounds wrong, go back to your backup and start again from Step 1, changing only one setting per test. Slow is fast here.
+
+---
+
+## 📦 Repository Topics and Details
+
+This project covers Windows PC troubleshooting, version checks, and backup-first instructions for microphone and speech setup in Scam With Your Friends. It is written for end users, not developers.
+
+Keywords: audio-settings, coop, game-guide, microphone, pc-gaming, scam-with-your-friends, troubleshooting, voice-chat, windows
